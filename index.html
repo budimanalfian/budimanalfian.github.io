@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio | Budiman Alfian, S.Kom.</title>
+    <title data-en="Portfolio | Budiman Alfian, S.Kom.">Portofolio | Budiman Alfian, S.Kom.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
@@ -151,6 +151,12 @@
 
         nav a:hover {
             color: var(--accent-cyan);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
 
         .theme-toggle {
@@ -763,48 +769,54 @@
             <a href="#" class="brand">Budiman<span>Alfian</span></a>
             <nav>
                 <ul>
-                    <li><a href="#tentang">Tentang</a></li>
-                    <li><a href="#portofolio">Pengalaman</a></li>
-                    <li><a href="#keahlian">Keahlian</a></li>
-                    <li><a href="#sertifikat">Sertifikat</a></li>
-                    <li><a href="#pendidikan">Pendidikan</a></li>
-                    <li><a href="#kontak">Kontak</a></li>
+                    <li><a href="#tentang" data-en="About">Tentang</a></li>
+                    <li><a href="#portofolio" data-en="Experience">Pengalaman</a></li>
+                    <li><a href="#proyek" data-en="My Projects">Proyek Saya</a></li>
+                    <li><a href="#keahlian" data-en="Skills">Keahlian</a></li>
+                    <li><a href="#sertifikat" data-en="Certificates">Sertifikat</a></li>
+                    <li><a href="#pendidikan" data-en="Education">Pendidikan</a></li>
+                    <li><a href="#kontak" data-en="Contact">Kontak</a></li>
                 </ul>
             </nav>
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan mode cerah"
-                aria-pressed="false">
-                <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="4"></circle>
-                    <path
-                        d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42">
-                    </path>
-                </svg>
-                <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path>
-                </svg>
-            </button>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="languageToggle" type="button" aria-label="Switch to English"
+                    aria-pressed="false" title="Switch to English">EN</button>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan mode cerah"
+                    aria-pressed="false">
+                    <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path
+                            d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42">
+                        </path>
+                    </svg>
+                    <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path>
+                    </svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <!-- Hero Full Page -->
     <section class="hero-full">
         <div class="hero-content">
-            <span class="badge">Portofolio • Sistem Komputer</span>
+            <span class="badge" data-en="Portfolio • Computer Systems">Portofolio • Sistem Komputer</span>
             <h1>Budiman Alfian, S.Kom.</h1>
             <div class="subtitle">Web &amp; CMS Administrator | Digital Governance &amp; Editing</div>
-            <p>
+            <p
+                data-en="A Computer Systems graduate (GPA 3.44) with experience managing government websites and WordPress &amp; OpenSID CMS, as well as beginner-level editing with CapCut and Canva.">
                 Lulusan S-1 Sistem Komputer (IPK 3,44) yang berpengalaman mengelola situs web instansi pemerintahan,
                 sistem CMS WordPress &amp; OpenSID serta editing
                 pemula menggunakan CapCut dan Canva.
             </p>
             <div class="hero-actions">
-                <a href="#portofolio" class="btn btn-primary">Lihat Pengalaman</a>
-                <a href="assets/Budiman-Alfian-Resume.pdf" target="_blank" rel="noopener" class="btn btn-resume">Lihat
-                    Resume</a>
-                <a href="https://wa.me/6289618208447" target="_blank" rel="noopener" class="btn btn-outline">Hubungi via
-                    WhatsApp</a>
+                <a href="#portofolio" class="btn btn-primary" data-en="View Experience">Lihat Pengalaman</a>
+                <a href="assets/Budiman-Alfian-Resume.pdf" target="_blank" rel="noopener" class="btn btn-resume"
+                    data-en="View Resume">Lihat Resume</a>
+                <a href="https://wa.me/6289618208447" target="_blank" rel="noopener" class="btn btn-outline"
+                    data-en="Contact via WhatsApp">Hubungi via WhatsApp</a>
             </div>
         </div>
     </section>
@@ -813,16 +825,18 @@
     <section id="tentang" class="section-band alt">
         <div class="section-inner">
             <div class="section-header">
-                <span class="section-tag">Profil Singkat</span>
-                <h2 class="section-title">Tentang Saya</h2>
+                <span class="section-tag" data-en="Brief Profile">Profil Singkat</span>
+                <h2 class="section-title" data-en="About Me">Tentang Saya</h2>
             </div>
             <div class="about-content">
-                <p>
-                    Saya adalah lulusan <strong>Sarjana Sistem Komputer</strong> dengan <strong>IPK 3,44</strong> yang
-                    terbiasa bekerja secara kolaboratif dalam tim maupun mandiri pada lingkungan kerja berbasis
+                <p
+                    data-en="I am a <strong>Computer Systems graduate</strong> with a <strong>GPA of 3.44</strong>, accustomed to collaborating in teams and working independently in information technology and public service environments.">
+                    Saya adalah lulusan <strong>Sarjana Sistem Komputer</strong> dengan <strong>IPK 3,44</strong>
+                    yang terbiasa bekerja secara kolaboratif dalam tim maupun mandiri pada lingkungan kerja berbasis
                     teknologi informasi dan pelayanan publik.
                 </p>
-                <p>
+                <p
+                    data-en="In my role as a <strong>Website Management Technical Staff member</strong> at the <strong>Ogan Komering Ilir Regency Communications and Informatics Office</strong>, I handle the development and maintenance of websites for regional agencies, urban villages, and villages; verify Electronic Signature (BSrE) services; support administration and planning data processing; and create basic edits using CapCut and Canva.">
                     Dalam keseharian kerja sebagai <strong>Tenaga Teknis Pengelola Website</strong> di <strong>Dinas
                         Komunikasi dan Informatika Kabupaten Ogan Komering Ilir</strong>, saya menangani pengembangan
                     dan pemeliharaan situs web Organisasi Perangkat Daerah (OPD), kelurahan, dan portal desa, verifikasi
@@ -832,15 +846,17 @@
 
                 <div class="stats-row">
                     <div class="stat-item">
-                        <div class="stat-value">S-1 Sistem Komputer</div>
-                        <div class="stat-label">Universitas Sriwijaya • Fakultas Ilmu Komputer (IPK 3,44)</div>
+                        <div class="stat-value" data-en="B.Sc. in Computer Systems">S-1 Sistem Komputer</div>
+                        <div class="stat-label" data-en="Sriwijaya University • Faculty of Computer Science (GPA 3.44)">
+                            Universitas Sriwijaya • Fakultas Ilmu Komputer (IPK 3,44)</div>
                     </div>
                     <div class="stat-item">
                         <div class="stat-value">Diskominfo Kab. OKI</div>
-                        <div class="stat-label">Tenaga Teknis Pengelola Website</div>
+                        <div class="stat-label" data-en="Website Management Technical Staff">Tenaga Teknis Pengelola
+                            Website</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-value">Web, TTE &amp; Editing</div>
+                        <div class="stat-value" data-en="Web, E-Signature &amp; Editing">Web, TTE &amp; Editing</div>
                         <div class="stat-label">WordPress, OpenSID, BSrE, CapCut &amp; Canva</div>
                     </div>
                 </div>
@@ -852,8 +868,8 @@
     <section id="portofolio" class="section-band">
         <div class="section-inner">
             <div class="section-header">
-                <span class="section-tag">Rekam Jejak Kerja</span>
-                <h2 class="section-title">Pengalaman Utama</h2>
+                <span class="section-tag" data-en="Work History">Rekam Jejak Kerja</span>
+                <h2 class="section-title" data-en="Key Experience">Pengalaman Utama</h2>
             </div>
 
             <div class="grid-cards">
@@ -861,28 +877,21 @@
                 <article class="card">
                     <div>
                         <span class="card-category">Web &amp; CMS Management</span>
-                        <h3>Pengelolaan Website Instansi &amp; Portal Desa</h3>
-                        <div class="card-org">Tenaga Teknis Pengelola Website — Diskominfo Kab. Ogan Komering Ilir</div>
+                        <h3 data-en="Institutional Website &amp; Village Portal Management">Pengelolaan Website Instansi
+                            &amp; Portal Desa</h3>
+                        <div class="card-org"
+                            data-en="Website Management Technical Staff — Ogan Komering Ilir Regency Communications and Informatics Office">
+                            Tenaga Teknis Pengelola Website — Diskominfo Kab. Ogan Komering Ilir</div>
                         <ul>
-                            <li>Membangun, menyesuaikan tema, mengelola struktur konten dan <em>plugin</em>, serta
-                                menjaga keamanan dan pemeliharaan berkala situs web instansi dan OPD,
-                                <a class="site-link" href="https://km.kaboki.go.id/" target="_blank"
-                                    rel="noopener"><span>km.kaboki.go.id</span><svg viewBox="0 0 16 16" fill="none"
-                                        aria-hidden="true">
-                                        <path d="M5 3.5h7.5V11M12.25 3.75 4.5 11.5" stroke="currentColor"
-                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg></a>.
-                            </li>
-                            <li>Mendukung pengembangan dan pengelolaan portal desa berbasis OpenSID, termasuk
+                            <li
+                                data-en="Build and customize themes, manage content structures and <em>plugins</em>, and perform regular maintenance for agency websites.">
+                                Membangun, menyesuaikan tema, mengelola struktur konten dan <em>plugin</em>, serta
+                                melakukan pemeliharaan berkala situs web instansi dan OPD.</li>
+                            <li
+                                data-en="Support the development and management of an OpenSID-based village portal, including editing menus, adding <em>widgets</em>, organizing articles, and improving the interface to make it more appealing and informative.">
+                                Mendukung pengembangan dan pengelolaan portal desa berbasis OpenSID, termasuk
                                 penyuntingan menu, penambahan <em>widget</em>, penataan artikel, serta peningkatan
-                                tampilan antarmuka agar lebih menarik dan informatif.
-                                <br><a class="site-link" href="https://suryaadi.desa.id/" target="_blank"
-                                    rel="noopener"><span>suryaadi.desa.id</span>
-                                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                        <path d="M5 3.5h7.5V11M12.25 3.75 4.5 11.5" stroke="currentColor"
-                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg></a>
-                            </li>
+                                tampilan antarmuka agar lebih menarik dan informatif.</li>
                         </ul>
                     </div>
                     <div class="tags">
@@ -896,40 +905,112 @@
                 <article class="card">
                     <div>
                         <span class="card-category">Digital Governance &amp; Administration</span>
-                        <h3>Verifikasi TTE BSrE &amp; Dukungan Sistem Pemerintahan</h3>
-                        <div class="card-org">Verifikator TTE BSrE — Diskominfo Kab. Ogan Komering Ilir</div>
+                        <h3 data-en="BSrE E-Signature Verification &amp; Government Systems Support">Verifikasi TTE BSrE
+                            &amp; Dukungan Sistem Pemerintahan</h3>
+                        <div class="card-org"
+                            data-en="BSrE E-Signature Verifier — Ogan Komering Ilir Regency Communications and Informatics Office">
+                            Verifikator TTE BSrE — Diskominfo Kab. Ogan Komering Ilir</div>
                         <ul>
-                            <li>Memproses pendaftaran pengguna Tanda Tangan Elektronik (TTE BSrE), memeriksa kelengkapan
+                            <li
+                                data-en="Process Electronic Signature (BSrE) user registrations, review required documents (appointment decree, ID card, and biodata), and coordinate activation links until accounts are active.">
+                                Memproses pendaftaran pengguna Tanda Tangan Elektronik (TTE BSrE), memeriksa kelengkapan
                                 dokumen (SK jabatan, KTP, dan biodata), serta mengoordinasikan tautan aktivasi hingga
                                 akun aktif.</li>
-                            <li>Mendukung penginputan dan pengolahan data pada <strong>Sistem Informasi Pemerintahan
+                            <li
+                                data-en="Support data entry and processing in the <strong>Regional Government Information System (SIPD)</strong>.">
+                                Mendukung penginputan dan pengolahan data pada <strong>Sistem Informasi Pemerintahan
                                     Daerah (SIPD)</strong>.</li>
-                            <li>Membantu proses migrasi akun aplikasi <strong>Presisi</strong> bagi pegawai di
+                            <li
+                                data-en="Assist with migrating <strong>Presisi</strong> application accounts for local government employees.">
+                                Membantu proses migrasi akun aplikasi <strong>Presisi</strong> bagi pegawai di
                                 lingkungan pemerintah daerah.</li>
                         </ul>
                     </div>
                     <div class="tags">
                         <span class="tag">TTE BSrE</span>
                         <span class="tag">SIPD</span>
-                        <span class="tag">Verifikasi &amp; Data</span>
+                        <span class="tag" data-en="Verification &amp; Data">Verifikasi &amp; Data</span>
                     </div>
                 </article>
 
                 <!-- Kartu 3 -->
                 <article class="card">
                     <div>
-                        <span class="card-category">Editing (Pemula)</span>
-                        <h3>Editing Konten &amp; Desain Dasar</h3>
-                        <div class="card-org">Dukungan Dokumentasi &amp; Publikasi — Diskominfo Kab. OKI</div>
+                        <span class="card-category" data-en="Editing (Beginner)">Editing (Pemula)</span>
+                        <h3 data-en="Basic Content Editing &amp; Design">Editing Konten &amp; Desain Dasar</h3>
+                        <div class="card-org"
+                            data-en="Documentation &amp; Publication Support — Ogan Komering Ilir Regency Communications and Informatics Office">
+                            Dukungan Dokumentasi &amp; Publikasi — Diskominfo Kab. OKI</div>
                         <ul>
-                            <li>Berperan sebagai <strong>pemula editor dalam CapCut dan Canva</strong> untuk
+                            <li
+                                data-en="Work as a <strong>beginner editor using CapCut and Canva</strong> to make basic video edits and simple graphic designs/supporting materials.">
+                                Berperan sebagai <strong>pemula editor dalam CapCut dan Canva</strong> untuk
                                 penyuntingan video dasar serta pembuatan desain grafis/materi pendukung sederhana.</li>
                         </ul>
                     </div>
                     <div class="tags">
-                        <span class="tag">CapCut (Pemula)</span>
-                        <span class="tag">Canva (Pemula)</span>
-                        <span class="tag">Editing Dasar</span>
+                        <span class="tag" data-en="CapCut (Beginner)">CapCut (Pemula)</span>
+                        <span class="tag" data-en="Canva (Beginner)">Canva (Pemula)</span>
+                        <span class="tag" data-en="Basic Editing">Editing Dasar</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek Saya -->
+    <section id="proyek" class="section-band alt">
+        <div class="section-inner">
+            <div class="section-header">
+                <span class="section-tag" data-en="Selected Work">Contoh Hasil Kerja</span>
+                <h2 class="section-title" data-en="My Projects">Proyek Saya</h2>
+            </div>
+
+            <div class="grid-cards">
+                <article class="card">
+                    <div>
+                        <span class="card-category">Knowledge Management (KM)</span>
+                        <h3>Website Knowledge Management (KM)</h3>
+                        <div class="card-org" data-en="Government agency knowledge portal">Portal pengetahuan instansi
+                            pemerintahan</div>
+                        <ul>
+                            <li
+                                data-en="A web-based system designed to collect, organize, store, and share information and knowledge within a government agency.">
+                                Sistem berbasis web untuk mengumpulkan, mengatur, menyimpan, dan membagikan informasi
+                                serta pengetahuan di dalam instansi pemerintahan.</li>
+                        </ul>
+                    </div>
+                    <div class="tags">
+                        <a class="site-link" href="https://km.kaboki.go.id/" target="_blank" rel="noopener">
+                            <span data-en="Visit Website">Kunjungi Website</span>
+                            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M5 3.5h7.5V11M12.25 3.75 4.5 11.5" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <span class="card-category" data-en="Village Portal">Portal Desa</span>
+                        <h3 data-en="Surya Adi Village Website">Website Desa Surya Adi</h3>
+                        <div class="card-org" data-en="OpenSID-based village portal">Portal desa berbasis OpenSID</div>
+                        <ul>
+                            <li
+                                data-en="Support menu management, widget additions, article organization, and interface improvements.">
+                                Mendukung pengelolaan menu, penambahan widget, penataan artikel, dan peningkatan
+                                tampilan antarmuka.</li>
+                        </ul>
+                    </div>
+                    <div class="tags">
+                        <a class="site-link" href="https://suryaadi.desa.id/" target="_blank" rel="noopener">
+                            <span data-en="Visit Website">Kunjungi Website</span>
+                            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M5 3.5h7.5V11M12.25 3.75 4.5 11.5" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
                     </div>
                 </article>
             </div>
@@ -940,28 +1021,33 @@
     <section id="keahlian" class="section-band alt">
         <div class="section-inner">
             <div class="section-header">
-                <span class="section-tag">Kompetensi</span>
-                <h2 class="section-title">Keahlian Utama</h2>
+                <span class="section-tag" data-en="Competencies">Kompetensi</span>
+                <h2 class="section-title" data-en="Key Skills">Keahlian Utama</h2>
             </div>
 
             <div class="skills-grid">
                 <div class="skill-card">
                     <h4>Web &amp; CMS</h4>
-                    <p>WordPress, OpenSID, kustomisasi tema, manajemen plugin, serta pemeliharaan &amp; keamanan
-                        website.</p>
+                    <p data-en="WordPress, OpenSID, theme customization, plugin management, and website maintenance.">
+                        WordPress, OpenSID, kustomisasi tema, manajemen plugin, serta pemeliharaan website.</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Sistem &amp; Administrasi TI</h4>
-                    <p>Verifikasi TTE BSrE, entri &amp; pengolahan data SIPD, analisis data, penyusunan laporan teknis,
+                    <h4 data-en="IT Systems &amp; Administration">Sistem &amp; Administrasi TI</h4>
+                    <p
+                        data-en="BSrE e-signature verification, SIPD data entry and processing, data analysis, technical report writing, and planning administration.">
+                        Verifikasi TTE BSrE, entri &amp; pengolahan data SIPD, analisis data, penyusunan laporan teknis,
                         dan administrasi perencanaan.</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Editing (Pemula)</h4>
-                    <p>Pemula editor dalam CapCut dan Canva untuk penyuntingan video dan desain grafis dasar.</p>
+                    <h4 data-en="Editing (Beginner)">Editing (Pemula)</h4>
+                    <p data-en="Beginner-level editing in CapCut and Canva for basic video editing and graphic design.">
+                        Pemula editor dalam CapCut dan Canva untuk penyuntingan video dan desain grafis dasar.</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Kolaborasi &amp; Troubleshooting</h4>
-                    <p>Kerja tim lintas bidang, pemecahan masalah perangkat lunak &amp; perangkat keras secara mandiri,
+                    <h4 data-en="Collaboration &amp; Troubleshooting">Kolaborasi &amp; Troubleshooting</h4>
+                    <p
+                        data-en="Cross-functional teamwork, independent software and hardware troubleshooting, and attention to detail in public service.">
+                        Kerja tim lintas bidang, pemecahan masalah perangkat lunak &amp; perangkat keras secara mandiri,
                         dan ketelitian pelayanan publik.</p>
                 </div>
             </div>
@@ -972,33 +1058,36 @@
     <section id="sertifikat" class="section-band">
         <div class="section-inner">
             <div class="section-header">
-                <span class="section-tag">Pelatihan &amp; Kredensial</span>
-                <h2 class="section-title">Sertifikat</h2>
+                <span class="section-tag" data-en="Training &amp; Credentials">Pelatihan &amp; Kredensial</span>
+                <h2 class="section-title" data-en="Certificates">Sertifikat</h2>
             </div>
 
             <div class="cert-list">
                 <article class="cert-card">
                     <div>
                         <span class="cert-year">2026</span>
-                        <h4>Fundamental of Assistant Web Developer - Nasional</h4>
+                        <h4 data-en="Fundamental of Assistant Web Developer - National">Fundamental of Assistant Web
+                            Developer - Nasional</h4>
                         <div class="cert-issuer">Digital Talent Academy • Digital Talent Scholarship (KOMDIGI)</div>
                     </div>
-                    <div class="cert-meta">Durasi: 11,5 Jam Pelatihan • 26 November 2026</div>
+                    <div class="cert-meta" data-en="Duration: 11.5 Training Hours • November 26, 2026">Durasi: 11,5 Jam
+                        Pelatihan • 26 November 2026</div>
                     <a class="btn btn-outline cert-link"
                         href="assets/certificates/fundamental-assistant-web-developer.pdf" target="_blank"
-                        rel="noopener">Lihat Sertifikat (PDF)</a>
+                        rel="noopener" data-en="View Certificate (PDF)">Lihat Sertifikat (PDF)</a>
                 </article>
 
                 <article class="cert-card">
                     <div>
                         <span class="cert-year">2025</span>
-                        <h4>Edukasi Kesadaran Keamanan SPBE</h4>
+                        <h4 data-en="SPBE Security Awareness Training">Edukasi Kesadaran Keamanan SPBE</h4>
                         <div class="cert-issuer">Government Transformation Academy • Digital Talent Scholarship (KOMDIGI
                             / BPPTIK Cikarang)</div>
                     </div>
-                    <div class="cert-meta">Durasi: 17 Jam Pelatihan • 19 Juni 2025</div>
+                    <div class="cert-meta" data-en="Duration: 17 Training Hours • June 19, 2025">Durasi: 17 Jam
+                        Pelatihan • 19 Juni 2025</div>
                     <a class="btn btn-outline cert-link" href="assets/certificates/edukasi-kesadaran-keamanan-spbe.pdf"
-                        target="_blank" rel="noopener">Lihat Sertifikat (PDF)</a>
+                        target="_blank" rel="noopener" data-en="View Certificate (PDF)">Lihat Sertifikat (PDF)</a>
                 </article>
 
                 <article class="cert-card">
@@ -1007,22 +1096,25 @@
                         <h4>Cyber Security Bootcamp</h4>
                         <div class="cert-issuer">PT. Visionet Data Internasional (VisioNet Elevate)</div>
                     </div>
-                    <div class="cert-meta">Sertifikat Kelulusan Bootcamp • 27 April 2025</div>
+                    <div class="cert-meta" data-en="Bootcamp Completion Certificate • April 27, 2025">Sertifikat
+                        Kelulusan Bootcamp • 27 April 2025</div>
                     <a class="btn btn-outline cert-link" href="assets/certificates/cyber-security-bootcamp.pdf"
-                        target="_blank" rel="noopener">Lihat Sertifikat (PDF)</a>
+                        target="_blank" rel="noopener" data-en="View Certificate (PDF)">Lihat Sertifikat (PDF)</a>
                 </article>
 
                 <article class="cert-card">
                     <div>
                         <span class="cert-year">2024</span>
-                        <h4>Pemanfaatan Dashboard Pengembangan SDM Digital</h4>
+                        <h4 data-en="Using the Digital Human Resources Development Dashboard">Pemanfaatan Dashboard
+                            Pengembangan SDM Digital</h4>
                         <div class="cert-issuer">Government Transformation Academy • Digital Talent Scholarship
                             (KOMINFO)</div>
                     </div>
-                    <div class="cert-meta">Durasi: 5 Jam Pelatihan • 14 Oktober 2024</div>
+                    <div class="cert-meta" data-en="Duration: 5 Training Hours • October 14, 2024">Durasi: 5 Jam
+                        Pelatihan • 14 Oktober 2024</div>
                     <a class="btn btn-outline cert-link"
-                        href="assets/certificates/dashboard-pengembangan-sdm-digital.pdf" target="_blank"
-                        rel="noopener">Lihat Sertifikat (PDF)</a>
+                        href="assets/certificates/dashboard-pengembangan-sdm-digital.pdf" target="_blank" rel="noopener"
+                        data-en="View Certificate (PDF)">Lihat Sertifikat (PDF)</a>
                 </article>
 
                 <article class="cert-card">
@@ -1031,9 +1123,10 @@
                         <h4>Database Design &amp; Programming with SQL</h4>
                         <div class="cert-issuer">Fresh Graduate Academy • Digital Talent Scholarship (KOMINFO)</div>
                     </div>
-                    <div class="cert-meta">Durasi: 210 Jam Pelatihan • 4 Oktober 2023</div>
+                    <div class="cert-meta" data-en="Duration: 210 Training Hours • October 4, 2023">Durasi: 210 Jam
+                        Pelatihan • 4 Oktober 2023</div>
                     <a class="btn btn-outline cert-link" href="assets/certificates/database-design-programming-sql.pdf"
-                        target="_blank" rel="noopener">Lihat Sertifikat (PDF)</a>
+                        target="_blank" rel="noopener" data-en="View Certificate (PDF)">Lihat Sertifikat (PDF)</a>
                 </article>
             </div>
         </div>
@@ -1043,25 +1136,26 @@
     <section id="pendidikan" class="section-band alt">
         <div class="section-inner">
             <div class="section-header">
-                <span class="section-tag">Latar Belakang Akademik</span>
-                <h2 class="section-title">Pendidikan</h2>
+                <span class="section-tag" data-en="Academic Background">Latar Belakang Akademik</span>
+                <h2 class="section-title" data-en="Education">Pendidikan</h2>
             </div>
 
             <div class="edu-grid">
                 <div class="edu-item">
                     <div>
-                        <h4>S-1 Sistem Komputer</h4>
-                        <p>Universitas Sriwijaya • Fakultas Ilmu Komputer</p>
+                        <h4 data-en="Bachelor's Degree in Computer Systems">S-1 Sistem Komputer</h4>
+                        <p data-en="Sriwijaya University • Faculty of Computer Science">Universitas Sriwijaya • Fakultas
+                            Ilmu Komputer</p>
                     </div>
-                    <span class="edu-badge">Lulus 2023 • IPK: 3,44</span>
+                    <span class="edu-badge" data-en="Graduated 2023 • GPA: 3.44">Lulus 2023 • IPK: 3,44</span>
                 </div>
 
                 <div class="edu-item">
                     <div>
-                        <h4>Sekolah Menengah Atas (SMA)</h4>
+                        <h4 data-en="Senior High School">Sekolah Menengah Atas (SMA)</h4>
                         <p>SMAN 1 Kayuagung</p>
                     </div>
-                    <span class="edu-badge">Lulus 2018</span>
+                    <span class="edu-badge" data-en="Graduated 2018">Lulus 2018</span>
                 </div>
             </div>
         </div>
@@ -1071,11 +1165,13 @@
     <section id="kontak" class="contact-band">
         <div class="contact-inner">
             <div class="contact-info">
-                <h3>Mari Terhubung &amp; Berkolaborasi</h3>
+                <h3 data-en="Let's Connect &amp; Collaborate">Mari Terhubung &amp; Berkolaborasi</h3>
                 <div class="contact-details">
-                    <span><strong>Domisili:</strong> Tanjung Rancing, Kecamatan Kayuagung, Kab. Ogan Komering Ilir,
-                        Sumatera Selatan</span>
-                    <span><strong>WhatsApp / Telepon:</strong> <a href="tel:+6289618208447">
+                    <span><strong data-en="Location:">Domisili:</strong> <span
+                            data-en="Tanjung Rancing, Kayuagung District, Ogan Komering Ilir Regency, South Sumatra">Tanjung
+                            Rancing, Kecamatan Kayuagung, Kab. Ogan Komering Ilir,
+                            Sumatera Selatan</span></span>
+                    <span><strong data-en="WhatsApp / Phone:">WhatsApp / Telepon:</strong> <a href="tel:+6289618208447">
                             <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.6a8.5 8.5 0 1 1 16.3-3.9Z"></path>
@@ -1085,7 +1181,7 @@
                             </svg>
                             0896-1820-8447
                         </a></span>
-                    <span><strong>Email:</strong> <a href="mailto:budimanalfian@gmail.com">
+                    <span> <strong>Email:</strong> <a href="mailto:budimanalfian@gmail.com">
                             <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <rect x="3" y="5" width="18" height="14" rx="2"></rect>
@@ -1093,7 +1189,7 @@
                             </svg>
                             budimanalfian@gmail.com
                         </a></span>
-                    <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/budiman-alfian-a00566220/"
+                    <span> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/budiman-alfian-a00566220/"
                             target="_blank" rel="noopener">
                             <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path
@@ -1113,23 +1209,54 @@
                             d="M9 8.5c.3 2.8 2.3 4.8 5.2 5.5l1-1.1 1.8.8c.3.2.4.5.3.8-.2.7-.8 1.2-1.6 1.3-3.9-.3-7.5-3.7-7.7-7.2.1-.7.6-1.3 1.2-1.5.3-.1.6 0 .8.3l.7 1.8-1 1.1Z">
                         </path>
                     </svg>
-                    Chat WhatsApp Sekarang
+                    <span data-en="Chat on WhatsApp">Chat WhatsApp Sekarang</span>
                 </a>
             </div>
         </div>
     </section>
 
     <footer>
-        &copy; 2026 Budiman Alfian, S.Kom. — Portofolio.
+        <span data-en="&copy; 2026 Budiman Alfian, S.Kom. — Portfolio.">&copy; 2026 Budiman Alfian, S.Kom. —
+            Portofolio.</span>
     </footer>
 
     <script>
         const themeToggle = document.querySelector('#themeToggle');
+        const languageToggle = document.querySelector('#languageToggle');
+        const localizedElements = document.querySelectorAll('[data-en]');
+
+        localizedElements.forEach((element) => {
+            element.dataset.id = element.innerHTML;
+        });
+
+        const updateThemeLabel = () => {
+            const isLight = document.documentElement.dataset.theme === 'light';
+            const isEnglish = document.documentElement.lang === 'en';
+            const label = isEnglish
+                ? (isLight ? 'Switch to dark mode' : 'Switch to light mode')
+                : (isLight ? 'Aktifkan mode gelap' : 'Aktifkan mode cerah');
+            themeToggle.setAttribute('aria-label', label);
+        };
+
+        languageToggle.addEventListener('click', () => {
+            const isEnglish = document.documentElement.lang !== 'en';
+            localizedElements.forEach((element) => {
+                element.innerHTML = isEnglish ? element.dataset.en : element.dataset.id;
+            });
+            document.documentElement.lang = isEnglish ? 'en' : 'id';
+            languageToggle.textContent = isEnglish ? 'ID' : 'EN';
+            languageToggle.setAttribute('aria-pressed', String(isEnglish));
+            const languageLabel = isEnglish ? 'Ganti ke Bahasa Indonesia' : 'Switch to English';
+            languageToggle.setAttribute('aria-label', languageLabel);
+            languageToggle.title = languageLabel;
+            updateThemeLabel();
+        });
+
         themeToggle.addEventListener('click', () => {
             const isLight = document.documentElement.dataset.theme !== 'light';
             document.documentElement.dataset.theme = isLight ? 'light' : 'dark';
             themeToggle.setAttribute('aria-pressed', String(isLight));
-            themeToggle.setAttribute('aria-label', isLight ? 'Aktifkan mode gelap' : 'Aktifkan mode cerah');
+            updateThemeLabel();
         });
 
         const revealElements = document.querySelectorAll(
